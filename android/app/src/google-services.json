@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "614551302816",
+    "project_id": "stark-social",
+    "storage_bucket": "stark-social.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:614551302816:android:a2fb0a9d1a5a31e7b08fc5",
+        "android_client_info": {
+          "package_name": "com.example.stark_social"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_VitXEjT6_UfU_C9zAKxQFVC1xZS_1QM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
